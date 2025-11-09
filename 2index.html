@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OLX Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 40px;
+  background-color: #f8f9fa;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #007bff;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.logo:hover {
+  transform: scale(1.1);
+}
+
+.nav {
+  display: flex;
+  gap: 20px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s;
+}
+
+.nav a:hover {
+  color: #007bff;
+}
+
+.log {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.login {
+  text-decoration: none;
+  color: #007bff;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.login:hover {
+  color: #0056b3;
+}
+
+.sell-btn {
+  background-color: white;
+  border: 2px solid #00a49f;
+  color: #00a49f;
+  border-radius: 20px;
+  padding: 6px 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.sell-btn:hover {
+  background-color: #00a49f;
+  color: white;
+}
+
+/* Search Bar */
+.search-bar {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 15px 0;
+  background-color: #fff;
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+}
+
+.search-bar select,
+.search-bar input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.search-bar select:hover,
+.search-bar input:hover {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+
+.search-bar input {
+  width: 400px;
+}
+
+.search-btn {
+  background-color: #002f34;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.search-btn:hover {
+  background-color: #00484f;
+  transform: scale(1.05);
+}
+
+/* Categories */
+.categories {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 15px;
+  background-color: #fafafa;
+  border-bottom: 1px solid #ddd;
+}
+
+.categories a {
+  text-decoration: none;
+  color: #002f34;
+  font-weight: 600;
+  position: relative;
+  transition: color 0.3s, transform 0.2s;
+}
+
+.categories a:hover {
+  color: #007bff;
+  transform: translateY(-2px);
+}
+
+/* Banner */
+.banner {
+  background: linear-gradient(to right, #8a2be2, #4b0082);
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+  transition: background 0.4s;
+}
+
+.banner:hover {
+  background: linear-gradient(to right, #7a1fc8, #3b0073);
+}
+
+.banner span {
+  display: block;
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+/* Product */
+.product {
+  text-align: center;
+  padding: 60px 20px;
+  transition: transform 0.3s;
+}
+
+.product:hover {
+  transform: scale(1.02);
+}
+
+.product h1 {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.product p {
+  color: #555;
+  font-size: 18px;
+}
+
+
+.main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.box {
+  width: 100px;
+  text-align: center;
+  margin: 15px;
+}
+
+.box img {
+  width: 60px;
+  height: 60px;
+}
+
+.box p {
+  font-size: 14px;
+  color: #333;
+  margin-top: 8px;
+  line-height: 1.2em;
+}
+
+
+</style>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">OLX</div>
+    <nav class="nav">
+      <a href="#">Motors</a>
+      <a href="#">Property</a>
+    </nav>
+    <div class="log">
+      <a href="#" class="login">Login</a>
+      <button class="sell-btn">+ SELL</button>
+    </div>
+  </header>
+
+  <!-- Search Bar -->
+  <section class="search-bar">
+    <select>
+      <option>Pakistan</option>
+    </select>
+    <input type="text" placeholder="Find Cars, Mobile Phones and more...">
+    <button class="search-btn">Search</button>
+  </section>
+
+  <!-- Category Bar -->
+  <section class="categories">
+    <a href="#">All Categories</a>
+    <a href="#">Mobile Phones</a>
+    <a href="#">Cars</a>
+    <a href="#">Motorcycles</a>
+    <a href="#">Houses</a>
+    <a href="#">Video-Audios</a>
+    <a href="#">Tablets</a>
+    <a href="#">Land & Plots</a>
+  </section>
+
+  <!-- Banner -->
+  <section class="banner purple">
+    <h2>PURPLE GRAPE <span>A FLAVOUR SO FANCY</span></h2>
+  </section>
+
+  <!-- Product Section -->
+  <section class="product">
+    <h1>realme C85 Pro</h1>
+    <p>7000mAh Titan Battery | 4000nit Ultra Bright AMOLED Display</p>
+  </section>
+  
+  <section class="list">
+    <div class="main">
+    <div class="box">
+      <img src="images/mobile.png" alt="Mobiles">
+      <p>Mobiles</p>
+    </div>
+
+    <div class="box">
+      <img src="images/vehicle.png" alt="Vehicles">
+      <p>Vehicles</p>
+    </div>
+
+    <div class="box">
+      <img src="images/property-sale.png" alt="Property For Sale">
+      <p>Property<br>For Sale</p>
+    </div>
+
+    <div class="box">
+      <img src="images/property-rent.png" alt="Property For Rent">
+      <p>Property<br>For Rent</p>
+    </div>
+
+    <div class="box">
+      <img src="images/electronics.png" alt="Electronics & Home">
+      <p>Electronics & Home</p>
+    </div>
+
+    <div class="box">
+      <img src="images/bike.png" alt="Bikes">
+      <p>Bikes</p>
+    </div>
+
+    <div class="box">
+      <img src="images/business.png" alt="Business">
+      <p>Business,<br>Industrial &...</p>
+    </div>
+
+    <div class="box">
+      <img src="images/services.png" alt="Services">
+      <p>Services</p>
+    </div>
+
+    <div class="box">
+      <img src="images/jobs.png" alt="Jobs">
+      <p>Jobs</p>
+    </div>
+
+    <div class="box">
+      <img src="images/animals.png" alt="Animals">
+      <p>Animals</p>
+    </div>
+
+    <div class="box">
+      <img src="images/furniture.png" alt="Furniture & Home Decor">
+      <p>Furniture &<br>Home Decor</p>
+    </div>
+
+    <div class="box">
+      <img src="images/fashion.png" alt="Fashion & Beauty">
+      <p>Fashion &<br>Beauty</p>
+    </div>
+
+    <div class="box">
+      <img src="images/books.png" alt="Books, Sports & Hobbies">
+      <p>Books, Sports<br>& Hobbies</p>
+    </div>
+
+    <div class="box">
+      <img src="images/kids.png" alt="Kids">
+      <p>Kids</p>
+    </div>
+  </div>
+
+  </section>
+  
+ 
+
+</body>
+</html>
